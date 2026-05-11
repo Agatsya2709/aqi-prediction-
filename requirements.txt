@@ -1,0 +1,10 @@
+flask>=2.2
+fastapi>=0.136
+httpx>=0.28
+joblib>=1.2
+numpy>=1.23
+pandas>=1.5
+requests>=2.33
+scikit-learn>=1.2
+shap>=0.51
+uvicorn>=0.46
